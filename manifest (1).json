@@ -1,0 +1,13 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Galaxy War",
+  "orientation": "any",
+  "scope": "/galaxy-war/",
+  "short_name": "Galaxy War",
+  "start_url": "/galaxy-war/",
+  "theme_color": "#020208",
+  "id": "https://alibahadir2013-web.github.io/galaxy-war/",
+  "description": "Galaxy War uzay savaş oyunu."
+}
